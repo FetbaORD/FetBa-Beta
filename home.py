@@ -7,7 +7,7 @@ from streamlit_autorefresh import st_autorefresh
     
 # 1. Paramètres de la page
 st.set_page_config(
-    page_title="Centre de Contrôle Industriel par IA",
+    page_title="Centre de Contrôle Industriel",
     layout="wide",
     page_icon=":material/factory:"
 )
@@ -262,7 +262,7 @@ if not st.session_state.is_activated:
 # Rafraîchissement automatique
 st_autorefresh(interval=2000, key="refresh_clock")
 
-st.title(":material/factory: Centre de Contrôle Industriel par IA")
+st.title(":material/factory: Centre de Contrôle Industriel")
 
 
 # =========================================================================
