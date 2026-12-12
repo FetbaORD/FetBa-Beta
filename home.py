@@ -7,7 +7,7 @@ from streamlit_autorefresh import st_autorefresh
     
 # 1. Paramètres de la page
 st.set_page_config(
-    page_title="Cntre d'optimisation d'Ordonnancement",
+    page_title="Centre d'optimisation d'Ordonnancement",
     layout="wide",
     page_icon=":material/factory:"
 )
@@ -262,7 +262,7 @@ if not st.session_state.is_activated:
 # Rafraîchissement automatique
 st_autorefresh(interval=2000, key="refresh_clock")
 
-st.title(":material/factory: Centre de Contrôle Industriel")
+st.title(":material/factory: Platforme d'optimisation d'Ordonnancement")
 
 
 # =========================================================================
