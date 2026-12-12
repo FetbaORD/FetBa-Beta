@@ -323,7 +323,7 @@ sidebar_status(f":material/verified_user: Version sous licence jusqu'au : {st.se
 st.sidebar.info(license_status_text)
 
 
-st.markdown("### Système intelligent de surveillance et d'ordonnancement d'usine")
+st.markdown("### FETBA – Plateforme intelligente d’optimisation et d’aide à la décision pour l’ordonnancement industriel.")
 st.markdown("---")
 
 # Panneau de contrôle supérieur
