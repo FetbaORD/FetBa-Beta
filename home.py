@@ -349,15 +349,5 @@ with col_action:
 
 st.markdown("---")
 
-# Reste de la page (architecture, aperçu...)
-col1, col2 = st.columns(2)
-with col1:
-    st.subheader(":material/analytics: Aperçu rapide")
-    st.info("""
-    🔹 **Système de surveillance** - Suivi des machines en temps réel  
-    - Alertes capteurs (température, vibration...)  
-    - Journal des pannes (machine, heure de début, durée)  
-    """)
-
 
 st.caption("Système industriel IA v1.0 | Accès réservé aux utilisateurs autorisés")
