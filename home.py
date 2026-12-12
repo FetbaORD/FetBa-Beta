@@ -359,14 +359,5 @@ with col1:
     - Journal des pannes (machine, heure de début, durée)  
     """)
 
-with col2:
-    st.subheader(":material/schema: Architecture du système")
-    st.code("""
-Interface utilisateur (Streamlit)
-        ↓
-Surveillance ←→ Ordonnancement (GA)
-        ↓
-    Alertes ←→ Journaux
-    """)
 
 st.caption("Système industriel IA v1.0 | Accès réservé aux utilisateurs autorisés")
