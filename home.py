@@ -7,7 +7,7 @@ from streamlit_autorefresh import st_autorefresh
     
 # 1. Paramètres de la page
 st.set_page_config(
-    page_title="Centre de Contrôle Industriel",
+    page_title="Cntre d'optimisation d'Ordonnancement",
     layout="wide",
     page_icon=":material/factory:"
 )
